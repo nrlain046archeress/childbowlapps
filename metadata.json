@@ -1,0 +1,6 @@
+{
+  "name": "ChildBowl",
+  "description": "Customized Malaysian toddler nutrition meal plans, dynamic food swappers, and tracking systems for baby growth metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
